@@ -17,7 +17,7 @@ class Expense(Base):
     )
 
     amount: Mapped[float] = mapped_column(
-        Numeric(10, 2),
+        Numeric(19, 4),
         nullable=False
     )
 
