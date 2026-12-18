@@ -1,1 +1,29 @@
+
 .env
+.env.*
+!.env.example
+
+
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+
+# Logs
+*.log
